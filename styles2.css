@@ -1,0 +1,14 @@
+h1 {
+  color: blue;
+}
+h2{
+    color: aquamarine;
+}
+p {
+  color: red;
+  font-Family:courier;
+  font-size: 160%;
+  border: 2px solid rgb(0, 0, 0);
+  padding: 20px;
+  margin: 50px;
+}

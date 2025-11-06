@@ -1,0 +1,21 @@
+    .my-box {
+            /* กำหนดขอบ (Border) เพื่อให้เห็นรูปร่างกล่อง */
+            border: 2px solid #333; 
+            
+            /* กำหนดสีพื้นหลัง (Background Color) */
+            background-color: #d6a2cb; 
+            
+            /* กำหนดความกว้าง (Width) */
+            width: 80%; 
+            
+            /* กำหนดพื้นที่ว่างภายในกล่อง (Padding) */
+            padding: 20px; 
+            
+            /* จัดกึ่งกลางกล่องในหน้า (ถ้าต้องการ) */
+            margin: 20px auto; 
+            
+            /* กำหนดลักษณะเพิ่มเติม เช่น มุมโค้งมน */
+            border-radius: 10px; 
+        }
+
+  
